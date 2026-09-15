@@ -1,0 +1,25 @@
+{
+  "name": "bug-snap",
+  "version": "1.0.0",
+  "description": "Turn screenshots and notes into structured GitHub issues",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:jordanantonio/bug-snap",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build && npm run build:cli",
+    "build:cli": "esbuild cli/bug-snap.ts --bundle --platform=node --format=esm --outfile=dist/cli.js",
+    "prepack": "npm run build:cli"
+  },
+  "bin": {
+    "bug-snap": "bin/bug-snap"
+  },
+  "files": [
+    "bin",
+    "dist/cli.js"
+  ]
+}
