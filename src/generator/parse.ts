@@ -7,7 +7,7 @@ export function parse(note: string) {
   const lines = note
     .trim()
     .replace(/\r/g, "")
-    .split(/\n+|(?<=[.!?])\s+(?=[A-Z])/i)
+    .split(/\n+|(?<!\d\.)(?<=[.!?])\s+(?=[A-Z])/i)
     .flatMap((line) =>
       line.split(
         /(?:,\s*|\s+)(?=(?:then|next|finally|instead|but|expected:|actual:)\s)/i,
