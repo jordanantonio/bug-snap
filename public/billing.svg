@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="728" viewBox="0 0 1120 728" font-family="Arial, sans-serif" fill="#202538" font-size="21">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#242459"/><stop offset="1" stop-color="#5851dc"/></linearGradient><clipPath id="clip"><rect x="300" y="205" width="725" height="210" rx="20"/></clipPath></defs>
+<rect width="1120" height="728" fill="#fff"/>
+<path fill="#f6f7fb" d="M0 0H236V728H0Z"/>
+<path fill="#5b51e3" d="M32 59l19-32 18 32h-12l-6-11-7 11z"/>
+<text x="78" y="56" font-size="31" font-weight="bold">Alto</text>
+<g fill="#616b81"><text x="39" y="148">Overview</text><text x="39" y="210">Projects</text><text x="39" y="272">Members</text><text x="39" y="334">Integrations</text><text x="39" y="458">Settings</text></g>
+<rect x="20" y="358" width="196" height="52" rx="9" fill="#e7e6fd"/><text x="39" y="396" fill="#5342ce" font-weight="bold">Billing</text>
+<circle cx="51" cy="658" r="22" fill="#c4c7ff"/><text x="38" y="665" font-size="18">JD</text><text x="87" y="666">Jamie D.</text>
+<text x="300" y="66" font-size="18" fill="#69748a">Workspace    /    Settings    /    Billing</text>
+<text x="300" y="151" font-size="42" font-weight="bold">Billing &amp; plans</text>
+<g clip-path="url(#clip)"><rect x="300" y="205" width="725" height="210" fill="url(#g)"/>
+<g fill="none" stroke="#b4a6ff" stroke-width="48" opacity=".28"><circle cx="945" cy="390" r="183"/><circle cx="945" cy="390" r="114"/><circle cx="945" cy="390" r="45"/></g></g>
+<g fill="#fff"><text x="340" y="257" font-size="17" letter-spacing="3">CURRENT PLAN</text><text x="340" y="320" font-size="41" font-weight="bold">Studio Pro</text><text x="340" y="373">$24 / month   ·   5 seats</text></g>
+<text x="300" y="493" font-size="27" font-weight="bold">Subscription</text>
+<rect x="300" y="524" width="725" height="103" rx="14" fill="white" stroke="#dcdfea" stroke-width="2"/>
+<text x="330" y="584" font-size="23">Your subscription renews on September 30, 2026</text>
+<rect x="757" y="546" width="241" height="58" rx="10" fill="#5648dc"/><text x="792" y="583" fill="white" font-weight="bold">Manage billing</text>
+</svg>
