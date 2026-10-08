@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="728" font-family="Arial, sans-serif" fill="#233439" font-size="24">
+<rect width="1120" height="728" fill="#e7f3f1"/>
+<rect x="176" y="109" width="768" height="510" rx="24" fill="#fff"/>
+<text x="232" y="202" font-weight="bold" font-size="42">Invite teammates</text>
+<text x="232" y="258" fill="#718687">Add a member to your workspace.</text>
+<text x="232" y="337">Email address</text>
+<rect x="232" y="363" width="656" height="74" rx="10" fill="white" stroke="#318975" stroke-width="3"/>
+<text x="257" y="408">jamie@example.com</text>
+<rect x="682" y="493" width="206" height="72" rx="12" fill="#127560"/>
+<text x="712" y="537" fill="white" font-weight="bold">Send invitation</text>
+<path d="M840 480H900V570H840Z" fill="white"/>
+<text x="546" y="537">Cancel</text>
+</svg>
