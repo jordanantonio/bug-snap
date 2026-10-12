@@ -6,7 +6,7 @@ import {
   Type,
   Blend,
   Crop,
-  SquareFill,
+  LockKeyhole,
   Undo2,
   Redo2,
 } from "lucide-react";
@@ -19,7 +19,7 @@ export const tools = [
   ["number", "Number", "N", CircleDot],
   ["text", "Text", "T", Type],
   ["blur", "Pixelate", "B", Blend],
-  ["redact", "Redact", "D", SquareFill],
+  ["redact", "Redact", "D", LockKeyhole],
   ["crop", "Crop", "C", Crop],
 ] as const;
 export function Toolbar({
