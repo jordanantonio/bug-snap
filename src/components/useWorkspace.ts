@@ -9,7 +9,7 @@ import { samples, type Sample } from "../capture/samples";
 import { decodeImage, loadFile } from "../capture/image";
 import { useImageInput } from "../capture/useImageInput";
 import { captureDisplay } from "../capture/display";
-import type { Snapshot } from "./recent";
+import type { Snapshot } from "./reportStorage";
 const blank = (): Report => ({ note: "", system: system(navigator.userAgent) });
 export function useWorkspace(notify: (message: string) => void) {
   const [image, setImage] = useState<HTMLImageElement>();

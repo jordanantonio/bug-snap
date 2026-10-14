@@ -1,6 +1,6 @@
 import { History, Bookmark } from "lucide-react";
 import { useRef, useState } from "react";
-import { save, recent, clearRecent, type Snapshot } from "./recent";
+import { save, recent, clearRecent, type Snapshot } from "./reportStorage";
 import type { Issue, Report } from "../generator/model";
 export function Recent({
   report,
