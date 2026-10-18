@@ -33,3 +33,12 @@ it("escapes nested fences", () =>
   ));
 it("caps titles", () =>
   expect(synthesize({ note: "x".repeat(250) }).title).toHaveLength(100));
+
+it.each([
+  "Search crashes.",
+  "Open checkout. Expected: payment. Actual: Search crashes.",
+])("states a single symptom only once for %s", (note) => {
+  const { body } = synthesize({ note });
+  expect(body.split("Search crashes.")).toHaveLength(2);
+  expect(body).toContain("## Actual behavior");
+});

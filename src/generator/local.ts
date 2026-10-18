@@ -28,7 +28,7 @@ export function synthesize(report: Report): Issue {
     report.template === "minimal"
       ? [report.note.trim()]
       : [
-          section(intro, summary || (!actual ? undefined : actual)),
+          section(intro, actual && summary !== actual ? summary : undefined),
           section("Steps to reproduce", list || "Not specified"),
           section(
             visual ? "Expected appearance" : "Expected behavior",
