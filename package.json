@@ -1,6 +1,6 @@
 {
   "name": "bug-snap",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Turn screenshots and notes into structured GitHub issues",
   "type": "module",
   "license": "MIT",
