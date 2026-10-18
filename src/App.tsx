@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Scan, Plus, ImagePlus, MousePointer2 } from "lucide-react";
 import { Canvas } from "./canvas/Canvas";
 import type { Tool } from "./canvas/annotationEngine";
-import { download } from "./canvas/exporter";
+import { download, copyPng } from "./canvas/exporter";
 import { useWorkspace } from "./components/useWorkspace";
 import { useShortcuts } from "./components/useShortcuts";
 import { Toolbar, tools } from "./components/Toolbar";
@@ -27,6 +27,16 @@ export default function App() {
   const undo = () => w.dispatch("undo"),
     redo = () => w.dispatch("redo");
   useShortcuts(choose, undo, redo);
+  async function copyImage() {
+    try {
+      if (w.output) {
+        await copyPng(w.output());
+        notify("PNG copied. Paste it into the GitHub issue.");
+      }
+    } catch {
+      notify("Clipboard unavailable. Download the PNG instead.");
+    }
+  }
   function saveImage() {
     try {
       if (w.output) download(w.output());
@@ -59,6 +69,7 @@ export default function App() {
             select={w.select}
             sample={w.sample}
             capture={w.capture}
+            copy={w.output ? copyImage : undefined}
             download={w.output ? saveImage : undefined}
           />
           <div className="stage">

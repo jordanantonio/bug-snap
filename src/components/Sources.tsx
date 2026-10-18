@@ -1,15 +1,17 @@
 import { useRef } from "react";
-import { MonitorUp, Upload, Download } from "lucide-react";
+import { MonitorUp, Upload, Download, Copy } from "lucide-react";
 import { samples, type Sample } from "../capture/samples";
 export function Sources({
   select,
   capture,
   sample,
   download,
+  copy,
 }: {
   select: (file: File) => void;
   capture: () => void;
   sample: (value: Sample) => void;
+  copy?: () => void;
   download?: () => void;
 }) {
   const ref = useRef<HTMLInputElement>(null);
@@ -49,11 +51,14 @@ export function Sources({
         ))}
       </select>
       <button
-        disabled={!download}
-        onClick={download}
-        title="Download PNG"
         className="ml-auto"
+        title="Copy PNG"
+        disabled={!copy}
+        onClick={copy}
       >
+        <Copy />
+      </button>
+      <button disabled={!download} onClick={download} title="Download PNG">
         <Download />
         PNG
       </button>

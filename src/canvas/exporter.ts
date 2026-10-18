@@ -16,3 +16,8 @@ export function download(url: string, name = "bug-snap.png") {
   link.download = name;
   link.click();
 }
+
+export async function copyPng(data: string) {
+  const blob = fetch(data).then((response) => response.blob());
+  await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+}
