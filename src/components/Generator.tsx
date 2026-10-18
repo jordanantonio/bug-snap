@@ -10,11 +10,18 @@ import { openai } from "../generator/openai";
 import { anthropic } from "../generator/anthropic";
 type Props = {
   report: Report;
+  override?: Issue;
   template: (t: Template) => void;
   image?: () => string;
   accept: (issue?: Issue) => void;
 };
-export function Generator({ report, template, image, accept }: Props) {
+export function Generator({
+  report,
+  template,
+  image,
+  accept,
+  override,
+}: Props) {
   const [mode, setMode] = useState("Local"),
     [key, setKey] = useState(""),
     [model, setModel] = useState(""),
@@ -25,7 +32,10 @@ export function Generator({ report, template, image, accept }: Props) {
     generation.current++;
     setBusy(false);
     setError("");
-  }, [report, image, mode]);
+    return () => {
+      generation.current++;
+    };
+  }, [report, image, mode, override]);
   async function generate() {
     if (!image) return;
     const id = ++generation.current;

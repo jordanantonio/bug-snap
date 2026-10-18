@@ -112,6 +112,7 @@ export default function App() {
                 template={(template) => w.patch({ template })}
                 image={w.output}
                 accept={w.edit}
+                override={w.custom}
               />
               <Preview issue={w.issue} edit={w.edit} custom={!!w.custom} />
             </section>

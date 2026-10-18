@@ -48,6 +48,7 @@ export function Preview({
           <label>
             Labels (comma separated)
             <input
+              key={JSON.stringify(issue.labels)}
               defaultValue={issue.labels.join(", ")}
               onBlur={(e) =>
                 edit({
